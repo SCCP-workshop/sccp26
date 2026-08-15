@@ -64,3 +64,20 @@ Topics of interest include (but are not limited to):
 | Workshop              | September 04, 2026 |
 
 All deadline times are 23:59 hrs [AoE](https://www.timeanddate.com/time/zones/aoe).
+
+<hr style="margin-top: 3rem; border: 0; border-top: 1px solid #eff0f1;">
+
+<div class="sponsors" style="margin-top: 2rem; text-align: center;">
+  <h3 style="margin-bottom: 0.4rem;">Thanks to Our Sponsors</h3>
+  <p style="color: #606c71; font-size: 0.9rem; margin-top: 0;">
+    SCCP 2026 is made possible by the support of our sponsors.
+    Interested in supporting the workshop?
+    See our <a href="sponsor.html">Call for Sponsorship</a>.
+  </p>
+  <div style="display: flex; flex-wrap: wrap; justify-content: center; align-items: center; gap: 2rem; margin-top: 1.5rem;">
+    <a href="https://www.futurewei.com/" target="_blank" rel="noopener">
+      <img src="pic/futurewei-logo.jpg" alt="Futurewei Technologies"
+           style="max-width: 300px; width: 100%; height: auto;">
+    </a>
+  </div>
+</div>
