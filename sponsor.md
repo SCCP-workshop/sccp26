@@ -21,6 +21,19 @@ researchers, and connects sponsors directly with a focused community working on
 problems that matter in production systems: transaction isolation, replication,
 memory models, and the tools that check them.
 
+## Current Sponsors
+
+SCCP 2026 is made possible by the support of our sponsors. Their contributions
+fund the [Student Registration Grant](grant.html) and help make the workshop
+accessible to students and early-career researchers.
+
+<div style="text-align: center; margin: 1.5rem 0 2.5rem;">
+  <a href="https://www.futurewei.com/" target="_blank" rel="noopener">
+    <img src="pic/futurewei-logo.jpg" alt="Futurewei Technologies"
+         style="max-width: 300px; width: 100%; height: auto;">
+  </a>
+</div>
+
 ## Why Sponsor SCCP
 
 * **A focused, technical audience.** SCCP gathers people who work specifically
