@@ -65,6 +65,12 @@ Topics of interest include (but are not limited to):
 
 All deadline times are 23:59 hrs [AoE](https://www.timeanddate.com/time/zones/aoe).
 
+### Student Registration Grant
+
+Thanks to our sponsors, SCCP 2026 offers grants covering the workshop
+registration fee for students. See the
+[Student Registration Grant](grant.html) page to apply.
+
 <hr style="margin-top: 3rem; border: 0; border-top: 1px solid #eff0f1;">
 
 <div class="sponsors" style="margin-top: 2rem; text-align: center;">
