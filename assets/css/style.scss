@@ -28,6 +28,7 @@
 
 .event-time {
   flex: 0 0 9rem;
+  font-size: 1.15rem;
   font-weight: 700;
   color: #157878;
   font-variant-numeric: tabular-nums;
@@ -35,14 +36,14 @@
 }
 
 .event-title {
-  font-size: 1.2rem;
+  font-size: 1.5rem;
   font-weight: 700;
   color: #159957;
 }
 
 .event.break .event-title {
-  font-size: 1rem;
-  font-weight: 400;
+  font-size: 1.3rem;
+  font-weight: 700;
   color: #606c71;
 }
 
