@@ -22,8 +22,9 @@ Session times will be announced closer to the workshop.
 
 ## Friday, September 4, 2026
 
+#### Opening remark (8:45--8:50)
 
-#### Keynote
+#### Keynote (8:45--9:40)
 _Speaker: Alexey Gotsman (IMDEA Software Institute and Amazon Web Services)_
 
 **Testing Consistency of Distributed Databases at AWS**
@@ -33,7 +34,7 @@ Abstract: Checking whether a given database run is correct with respect to the i
 Bio: Alexey Gotsman is a Research Professor at the IMDEA Software Institute in Madrid, Spain and a Scholar at Amazon Web Services. He obtained his PhD at the University of Cambridge, UK. His research interests are in distributed computing, software verification and the combinations of the two.
 
 
-#### Session 1: Checking Reality
+#### Session 1: Checking Reality (9:40--10:15)
 _Session Chair: Si Liu (Texas A&amp;M University)_
 
 [**Extending Elle for Transaction Workloads with Duplicate Values**](https://arxiv.org/pdf/2607.17515)  
@@ -42,10 +43,12 @@ _Zhiheng Cai (Tsinghua University), Si Liu (Texas A&amp;M University), Hengfeng 
 **[Efficient Black-Box Serializability Checking in the Presence of Range Predicates](papers/sccp26-serializability-range-predicates.pdf)**  
 _Qikang Liu (Simon Fraser University), Si Liu (Texas A&amp;M University), Yuepeng Wang (Simon Fraser University)_
 
-**[Specifying and Analyzing Transactional Consistency Models with Predicates](papers/sccp26-consistency-models-predicates.pdf)** (Extended Abstract)  
+**[Specifying and Analyzing Transactional Consistency Models with Predicates](papers/sccp26-consistency-models-predicates.pdf)** (Extended Abstract) (**lighting talk**)  
 _Hengfeng Wei (Hunan University), Si Liu (Texas A&amp;M University), Yuxing Chen (Renmin University of China)_
 
-#### Session 2: Who Broke Serializability and Snapshot Isolation?
+#### Coffee Break (10:15--10:45)
+
+#### Session 2: Who Broke Serializability and Snapshot Isolation? (10:45--11:15)
 _Session Chair: Shuai Mu (Stony Brook University)_
 
 **[Diagnosing the Structure of Strict-Serializability Violations Across Spanner-like Read-Only Transaction Protocols](papers/sccp26-strict-serializability-violations.pdf)**  
@@ -54,25 +57,25 @@ _Sejong Kim (Korea University), Yon Dohn Chung (Korea University)_
 **[Verified Key-Value Stores Satisfying Snapshot Isolation](papers/sccp26-verified-kv-snapshot-isolation.pdf)** (Extended Abstract)  
 _Arnaud Daby-Seesaram (Aarhus University), Léon Ducruet (Aarhus University), Lars Birkedal (Aarhus University), Amin Timany (Aarhus University)_
 
-#### Session 3: Many Models, One Theory
+#### Session 3: Many Models, One Theory (11:15--11:50)
 _Session Chair: Hengfeng Wei (Hunan University)_
+
+**[Polygraph: From Transaction Isolation Guarantees to Isolation Verification](papers/sccp26-polygraph.pdf)**  (**lighting talk**)
+_Jian Zhang (Northeastern University), Cheng Tan (Northeastern University)_
 
 [**Semantic Conformance of Concurrency Control Protocols under Mixed Isolation Levels**](http://arxiv.org/abs/2607.16696)  
 _Qiuhuan Xiong (Nanjing University), Si Liu (Texas A&amp;M University), Hengfeng Wei (Hunan University), Yuxing Chen (Renmin University of China), Jidong Ge (Nanjing University)_
 
-**[Polygraph: From Transaction Isolation Guarantees to Isolation Verification](papers/sccp26-polygraph.pdf)**  
-_Jian Zhang (Northeastern University), Cheng Tan (Northeastern University)_
-
 **[Reduce Once, Verify Many: Verifying Isolation Guarantees via Hierarchical Abstractions](papers/SCCP_2026_Ghasemirad_final.pdf)**  
 _Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (Texas A&amp;M University), David Basin (ETH Zurich)_
 
-#### Session 4: Consistency Goes Agentic
+#### Session 4: Consistency Goes Agentic (11:50--12:10)
 _Session Chair: Cheng Tan (Northeastern University)_
 
-**[Notified Serializability: A Consistency Model for Concurrent LLM Agents](papers/sccp26-notified-serializability.pdf)**  
+**[Notified Serializability: A Consistency Model for Concurrent LLM Agents](papers/sccp26-notified-serializability.pdf)** (**Best Paper**)  
 _Hongtao Lyu (Shanghai Jiao Tong University), Dingyan Zhang (Shanghai Jiao Tong University), Mingyu Wu (Shanghai Jiao Tong University), Xingda Wei (Shanghai Jiao Tong University), Haibo Chen (Shanghai Jiao Tong University)_
 
-**[Beyond Pass Rate: A Hierarchy of Behavioral Consistency for LLM Agents](papers/sccp26-behavioral-consistency-llm-agents.pdf)**  
+**[Beyond Pass Rate: A Hierarchy of Behavioral Consistency for LLM Agents](papers/sccp26-behavioral-consistency-llm-agents.pdf)** (**lighting talk**)  
 _Tian Lu (Northeastern University), Zikai Wang (Northeastern University), Cheng Tan (Northeastern University)_
 
 ---
