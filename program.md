@@ -60,7 +60,16 @@ _Sejong Kim (Korea University), Yon Dohn Chung (Korea University)_
 **[Verified Key-Value Stores Satisfying Snapshot Isolation](papers/sccp26-verified-kv-snapshot-isolation.pdf)** (Extended Abstract) &#127908;  
 _Arnaud Daby-Seesaram (Aarhus University), Léon Ducruet (Aarhus University), Lars Birkedal (Aarhus University), Amin Timany (Aarhus University)_
 
-#### Session 3: Many Models, One Theory (11:15--11:50)
+#### Session 3: Consistency Goes Agentic (11:15--11:35)
+_Session Chair: Cheng Tan (Northeastern University)_
+
+**[Notified Serializability: A Consistency Model for Concurrent LLM Agents](papers/sccp26-notified-serializability.pdf)** (**Best Paper** &#127942;) &#127908;  
+_Hongtao Lyu (Shanghai Jiao Tong University), Dingyan Zhang (Shanghai Jiao Tong University), Mingyu Wu (Shanghai Jiao Tong University), Xingda Wei (Shanghai Jiao Tong University), Haibo Chen (Shanghai Jiao Tong University)_
+
+**[Beyond Pass Rate: A Hierarchy of Behavioral Consistency for LLM Agents](papers/sccp26-behavioral-consistency-llm-agents.pdf)** &#9889;  
+_Tian Lu (Northeastern University), Zikai Wang (Northeastern University), Cheng Tan (Northeastern University)_
+
+#### Session 4: Many Models, One Theory (11:35--12:10)
 _Session Chair: Hengfeng Wei (Hunan University)_
 
 **[Polygraph: From Transaction Isolation Guarantees to Isolation Verification](papers/sccp26-polygraph.pdf)** &#9889;  
@@ -71,15 +80,6 @@ _Qiuhuan Xiong (Nanjing University), Si Liu (Texas A&amp;M University), Hengfeng
 
 **[Reduce Once, Verify Many: Verifying Isolation Guarantees via Hierarchical Abstractions](papers/SCCP_2026_Ghasemirad_final.pdf)** &#127908;  
 _Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (Texas A&amp;M University), David Basin (ETH Zurich)_
-
-#### Session 4: Consistency Goes Agentic (11:50--12:10)
-_Session Chair: Cheng Tan (Northeastern University)_
-
-**[Notified Serializability: A Consistency Model for Concurrent LLM Agents](papers/sccp26-notified-serializability.pdf)** (**Best Paper** &#127942;) &#127908;  
-_Hongtao Lyu (Shanghai Jiao Tong University), Dingyan Zhang (Shanghai Jiao Tong University), Mingyu Wu (Shanghai Jiao Tong University), Xingda Wei (Shanghai Jiao Tong University), Haibo Chen (Shanghai Jiao Tong University)_
-
-**[Beyond Pass Rate: A Hierarchy of Behavioral Consistency for LLM Agents](papers/sccp26-behavioral-consistency-llm-agents.pdf)** &#9889;  
-_Tian Lu (Northeastern University), Zikai Wang (Northeastern University), Cheng Tan (Northeastern University)_
 
 ---
 
