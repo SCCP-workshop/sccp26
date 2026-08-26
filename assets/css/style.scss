@@ -20,14 +20,13 @@
 .event.break     { border-left-color: #dfe6e6; margin-bottom: 1.5rem; }
 
 .event-head {
-  display: flex;
-  align-items: baseline;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: 9rem 1fr;
   column-gap: 1rem;
+  align-items: baseline;
 }
 
 .event-time {
-  flex: 0 0 9rem;
   font-size: 1.15rem;
   font-weight: 700;
   color: #157878;
@@ -57,7 +56,8 @@
 .event-body em:first-child { color: #606c71; }
 
 @media screen and (max-width: 42em) {
-  .event-time { flex-basis: 100%; font-size: 0.95rem; }
+  .event-head { grid-template-columns: 1fr; row-gap: 0.2rem; }
+  .event-time { font-size: 0.95rem; }
   .event-body { margin-left: 0; }
 }
 
