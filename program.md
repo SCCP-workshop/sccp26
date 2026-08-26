@@ -18,16 +18,25 @@ Remote attendance is available via Zoom:
 
 All times are **Eastern Time (ET, UTC&minus;4)**, the local time in Boston.
 
-**Talk format:** &#127908;&nbsp;Long talk (15 min) &nbsp;&middot;&nbsp;
-&#9889;&nbsp;Lightning talk (5 min) &nbsp;&middot;&nbsp; &#127942;&nbsp;Best Paper
+<div class="legend">
+  <strong>Talk format:</strong> &#127908;&nbsp;Long talk (15 min) &nbsp;&middot;&nbsp;
+  &#9889;&nbsp;Lightning talk (5 min) &nbsp;&middot;&nbsp; &#127942;&nbsp;Best Paper
+</div>
 
 ---
 
 ## Friday, September 4, 2026 (all times ET)
 
-#### Opening remark (8:45--8:50)
+<div class="schedule" markdown="1">
 
-#### Keynote (8:50--9:40)
+<div class="event break" markdown="1">
+<div class="event-head"><span class="event-time">8:45&ndash;8:50</span><span class="event-title">Opening remark</span></div>
+</div>
+
+<div class="event keynote" markdown="1">
+<div class="event-head"><span class="event-time">8:50&ndash;9:40</span><span class="event-title">Keynote</span></div>
+<div class="event-body" markdown="1">
+
 _Speaker: Alexey Gotsman (IMDEA Software Institute and Amazon Web Services)_
 
 **Testing Consistency of Distributed Databases at AWS**
@@ -36,8 +45,13 @@ Abstract: Checking whether a given database run is correct with respect to the i
 
 Bio: Alexey Gotsman is a Research Professor at the IMDEA Software Institute in Madrid, Spain and a Scholar at Amazon Web Services. He obtained his PhD at the University of Cambridge, UK. His research interests are in distributed computing, software verification and the combinations of the two.
 
+</div>
+</div>
 
-#### Session 1: Checking Reality (9:40--10:15)
+<div class="event session" markdown="1">
+<div class="event-head"><span class="event-time">9:40&ndash;10:15</span><span class="event-title">Session 1: Checking Reality</span></div>
+<div class="event-body" markdown="1">
+
 _Session Chair: Si Liu (Texas A&amp;M University)_
 
 [**Extending Elle for Transaction Workloads with Duplicate Values**](https://arxiv.org/pdf/2607.17515) &#127908;  
@@ -49,9 +63,17 @@ _Qikang Liu (Simon Fraser University), Si Liu (Texas A&amp;M University), Yuepen
 **[Specifying and Analyzing Transactional Consistency Models with Predicates](papers/sccp26-consistency-models-predicates.pdf)** (Extended Abstract) &#9889;  
 _Hengfeng Wei (Hunan University), Si Liu (Texas A&amp;M University), Yuxing Chen (Renmin University of China)_
 
-#### Coffee Break (10:15--10:45)
+</div>
+</div>
 
-#### Session 2: Who Broke Serializability and Snapshot Isolation? (10:45--11:15)
+<div class="event break" markdown="1">
+<div class="event-head"><span class="event-time">10:15&ndash;10:45</span><span class="event-title">Coffee Break</span></div>
+</div>
+
+<div class="event session" markdown="1">
+<div class="event-head"><span class="event-time">10:45&ndash;11:15</span><span class="event-title">Session 2: Who Broke Serializability and Snapshot Isolation?</span></div>
+<div class="event-body" markdown="1">
+
 _Session Chair: Shuai Mu (Stony Brook University)_
 
 **[Diagnosing the Structure of Strict-Serializability Violations Across Spanner-like Read-Only Transaction Protocols](papers/sccp26-strict-serializability-violations.pdf)** &#127908;  
@@ -60,7 +82,13 @@ _Sejong Kim (Korea University), Yon Dohn Chung (Korea University)_
 **[Verified Key-Value Stores Satisfying Snapshot Isolation](papers/sccp26-verified-kv-snapshot-isolation.pdf)** (Extended Abstract) &#127908;  
 _Arnaud Daby-Seesaram (Aarhus University), Léon Ducruet (Aarhus University), Lars Birkedal (Aarhus University), Amin Timany (Aarhus University)_
 
-#### Session 3: Consistency Goes Agentic (11:15--11:35)
+</div>
+</div>
+
+<div class="event session" markdown="1">
+<div class="event-head"><span class="event-time">11:15&ndash;11:35</span><span class="event-title">Session 3: Consistency Goes Agentic</span></div>
+<div class="event-body" markdown="1">
+
 _Session Chair: Cheng Tan (Northeastern University)_
 
 **[Notified Serializability: A Consistency Model for Concurrent LLM Agents](papers/sccp26-notified-serializability.pdf)** (**Best Paper** &#127942;) &#127908;  
@@ -69,7 +97,13 @@ _Hongtao Lyu (Shanghai Jiao Tong University), Dingyan Zhang (Shanghai Jiao Tong 
 **[Beyond Pass Rate: A Hierarchy of Behavioral Consistency for LLM Agents](papers/sccp26-behavioral-consistency-llm-agents.pdf)** &#9889;  
 _Tian Lu (Northeastern University), Zikai Wang (Northeastern University), Cheng Tan (Northeastern University)_
 
-#### Session 4: Many Models, One Theory (11:35--12:10)
+</div>
+</div>
+
+<div class="event session" markdown="1">
+<div class="event-head"><span class="event-time">11:35&ndash;12:10</span><span class="event-title">Session 4: Many Models, One Theory</span></div>
+<div class="event-body" markdown="1">
+
 _Session Chair: Hengfeng Wei (Hunan University)_
 
 **[Polygraph: From Transaction Isolation Guarantees to Isolation Verification](papers/sccp26-polygraph.pdf)** &#9889;  
@@ -81,6 +115,10 @@ _Qiuhuan Xiong (Nanjing University), Si Liu (Texas A&amp;M University), Hengfeng
 **[Reduce Once, Verify Many: Verifying Isolation Guarantees via Hierarchical Abstractions](papers/SCCP_2026_Ghasemirad_final.pdf)** &#127908;  
 _Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (Texas A&amp;M University), David Basin (ETH Zurich)_
 
+</div>
+</div>
+
+</div>
 ---
 
 [**AI-generated summaries of the accepted papers**](sccp26-paper-summaries.html)
