@@ -14,6 +14,11 @@ Remote attendance is available via Zoom:
 <div style="border: 1px solid #157878; border-left: 6px solid #157878; border-radius: 4px; padding: 1rem 1.25rem; margin: 1.5rem 0; background-color: #f5fafa;">
   <div style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: #157878; margin-bottom: 0.4rem;">Join us remotely</div>
   <a href="https://northeastern.zoom.us/j/96722215365" style="font-size: 1.25rem; font-weight: bold;">Workshop Zoom link</a>
+  <p style="margin: 0.6rem 0 0; color: #606c71; font-size: 0.95rem;">
+    The meeting is password protected. Please
+    <a href="mailto:naizhengtan@gmail.com?subject=SCCP%202026%20Zoom%20password">contact the PC chair</a>
+    and the password will be sent to you.
+  </p>
 </div>
 
 All times are **Eastern Time (ET, UTC&minus;4)**, the local time in Boston.
