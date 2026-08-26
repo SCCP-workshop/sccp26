@@ -5,6 +5,8 @@ title: SCCP - Symposium on Consistency Checking Principles (2026)
 The **1st Symposium on Consistency Checking Principles (SCCP)** will take place at Boston,
 in conjunction with [VLDB](https://vldb.org/2026/).
 
+**When:** September 4, 2026 &nbsp;&middot;&nbsp; **Where:** Commonwealth Ballroom C, Boston
+
 ### About SCCP
 
 SCCP is a new venue dedicated to the formal verification, runtime checking, and

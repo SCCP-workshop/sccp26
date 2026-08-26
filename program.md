@@ -9,7 +9,8 @@ in Boston. Paper titles link to the camera-ready PDF where available.
 
 The workshop is open to everyone working in this area; no registration or
 paper required. If you would like to attend, please contact [the chair](mailto:naizhengtan@gmail.com).
-Remote attendance is available via Zoom:
+The workshop takes place in **Commonwealth Ballroom C**.
+Remote attendance is also available via Zoom:
 
 <div style="border: 1px solid #157878; border-left: 6px solid #157878; border-radius: 4px; padding: 1rem 1.25rem; margin: 1.5rem 0; background-color: #f5fafa;">
   <div style="font-size: 0.9rem; text-transform: uppercase; letter-spacing: 0.05em; color: #157878; margin-bottom: 0.4rem;">Join us remotely</div>
@@ -30,7 +31,7 @@ All times are **Eastern Time (ET, UTC&minus;4)**, the local time in Boston.
 
 ---
 
-## Friday, September 4, 2026 (all times ET)
+## Friday, September 4, 2026 &mdash; Commonwealth Ballroom C (all times ET)
 
 <div class="schedule" markdown="1">
 
