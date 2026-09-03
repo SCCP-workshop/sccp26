@@ -17,21 +17,21 @@ They are provided as a convenience only; please consult the
 ## Session 1: Checking Reality
 
 ### 1. Extending Elle for Transaction Workloads with Duplicate Values
-*Zhiheng Cai (Tsinghua), Si Liu (Texas A&M), Hengfeng Wei (Hunan), Yuxing Chen (Renmin)*
+*Zhiheng Cai (Tsinghua), Si Liu (The Chinese University of Hong Kong, Shenzhen), Hengfeng Wei (Hunan), Yuxing Chen (Renmin)*
 
 Elle, the widely adopted black-box isolation validator behind Jepsen, crucially relies on the unique-value assumption: every value read can be deterministically matched to a single write. With duplicate values — which arise naturally in real workloads (e.g., via retries) and are precisely where many isolation bugs manifest — a read list like `[1,2,1]` no longer identifies which append produced each element, breaking WR and WW dependency inference; the paper further shows that a natural transaction-level "choice set" fix is unsound, admitting unfaithful acyclic resolutions and even masking non-serializable histories. The solution shifts to *operation-level* reasoning via list unfolding: each read list is unfolded into its successive prefixes linked by a new append order, so each list extension is attributed to a specific source append, with an append-order condition and acyclicity required at both the operation and transaction levels — proven sound and complete. The SMT-based prototype Elle⁺ (~3K lines of C++, using hyper-polygraphs) rediscovered two serializability bugs in MySQL 8.0 and MariaDB 11.5 that only trigger with duplicate values, and verifies histories of 10K transactions / 80K operations in under 100s even when every key receives duplicate appends.
 
 **Significance:** Removing Elle's unique-value assumption — with a soundness-and-completeness guarantee rather than a heuristic — closes the single biggest gap between what practical black-box checkers can consume and how real applications actually write data, unlocking a class of duplicate-value-only bugs that existing validators structurally cannot see.
 
 ### 2. Efficient Black-Box Serializability Checking in the Presence of Range Predicates
-*Qikang Liu (Simon Fraser), Si Liu (Texas A&M), Yuepeng Wang (Simon Fraser)*
+*Qikang Liu (Simon Fraser), Si Liu (The Chinese University of Hong Kong, Shenzhen), Yuepeng Wang (Simon Fraser)*
 
 Black-box serializability checkers largely target key-value histories where read-from dependencies are explicit; range predicates break this, since a predicate read or range update touches an unknown, state-dependent set of rows. The paper reduces checking to finding an accepting run in a deterministic finite automaton over candidate serial orders, made tractable by two ideas: merging transaction prefixes that reach identical database states, and pruning prefixes whose implied states contradict observed query results. Their tool, SerCheck, outperforms the state-of-the-art checkConsistency with a widening gap as workloads grow, verifying 106 serializable histories, detecting 298 violations, and reproducing 16 known serializability bugs in real databases.
 
 **Significance:** Predicate/range operations are where SQL databases actually get used and where most checkers give up, so an efficient state-based technique here moves black-box checking meaningfully closer to production SQL workloads.
 
 ### 3. Specifying and Analyzing Transactional Consistency Models with Predicates (Extended Abstract)
-*Hengfeng Wei (Hunan), Si Liu (Texas A&M), Yuxing Chen (Renmin)*
+*Hengfeng Wei (Hunan), Si Liu (The Chinese University of Hong Kong, Shenzhen), Yuxing Chen (Renmin)*
 
 Formal treatments of transactional consistency mostly ignore predicate operations, leaving predicate anomalies (like the subtleties around phantoms) defined informally and inconsistently across the literature. The paper extends execution models with predicate reads (classified as internal or external), introduces an ExtPred axiom governing which writes must "explain" an external predicate read, and adds new Pred-WR and Pred-RW dependency-edge types. On this foundation it proves the first characterization theorems for predicate-based histories: serializability iff the dependency graph is acyclic, and snapshot isolation iff every cycle contains two adjacent anti-dependency edges — carefully handling "changing matches," where an overwrite alters whether a row satisfies a predicate.
 
@@ -60,7 +60,7 @@ Testing finds isolation bugs but cannot rule them out, and prior formally verifi
 ## Session 3: Many Models, One Theory
 
 ### 6. Semantic Conformance of Concurrency Control Protocols under Mixed Isolation Levels
-*Qiuhuan Xiong (Nanjing), Si Liu (Texas A&M), Hengfeng Wei (Hunan), Yuxing Chen (Renmin), Jidong Ge (Nanjing)*
+*Qiuhuan Xiong (Nanjing), Si Liu (The Chinese University of Hong Kong, Shenzhen), Hengfeng Wei (Hunan), Yuxing Chen (Renmin), Jidong Ge (Nanjing)*
 
 Production databases (Oracle, MySQL, PostgreSQL, CockroachDB, TiDB) assign isolation levels per transaction, yet whether concurrency control protocols correctly enforce guarantees under such mixed settings has remained largely unanswered — mixing subtly complex level semantics, with database documentation leaving the combination underspecified. The paper develops MixIso, a formal semantic framework extending the Cerone-style (VIS, AR) axiomatic approach with *per-transaction visibility*: each transaction's observed effects must conform to the axioms of its own assigned level (RA, CC, PC, PSI, SI, or SER), preserving "isolation autonomy" — a transaction's guarantee depends only on its own level, so stronger transactions cannot impose visibility requirements on weaker ones. A protocol *conforms* if every history it produces admits a consistent abstract execution; MixIso is shown to generalize the homogeneous framework and to be equivalent to Bouajjani et al.'s recent formalization on their common levels. Two case studies demonstrate applicability: a conformance proof for the SI–S2PL protocol combining SI and serializability (used in Microsoft SQL Server and Oracle Berkeley DB), and a new protocol mixing PC, SI, and SER — via a construction that extracts VIS from a case analysis on each transaction's level and AR from commit timestamps.
 
@@ -74,7 +74,7 @@ Existing isolation formalisms were built for definition, not checking: they assu
 **Significance:** Polygraph reframes isolation theory around the needs of checkers rather than definitions, and the 98%-shared implementation is compelling evidence that one unified formalism can replace today's fragmented one-checker-per-level landscape.
 
 ### 8. Reduce Once, Verify Many: Verifying Isolation Guarantees via Hierarchical Abstractions
-*Shabnam Ghasemirad, Christoph Sprenger, Si Liu, David Basin (ETH Zurich / Texas A&M)*
+*Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (The Chinese University of Hong Kong, Shenzhen), David Basin (ETH Zurich)*
 
 In the authors' VerIso framework (VLDB 2025), proving that a protocol satisfies an isolation level means refining an abstract centralized model (CIL) — but the abstraction gap makes these proofs labor-intensive, and refinement alone is sometimes insufficient, forcing ad-hoc, per-protocol Lipton-style reduction arguments. This paper, fully formalized in Isabelle/HOL, makes three moves: a generic reduction framework (parameterized on an event system, a dependency relation, and a desired "good" event order) that proves any execution can be commuted into an order-consistent one; a dichotomy theorem over seven isolation levels — levels at or above update atomicity (UA, PSI, SI, SER, SSER) can be verified by direct refinement alone, while weaker levels (RA, CC) inherently require reduction because write conflicts cause "inverted commits" whose timestamp order diverges from execution order; and a hierarchy of intermediate models (TXM, TXM_UA↑, TXM_CC↓, and a distributed 2PC-shaped DTXM) in which the reduction is performed *once and for all* at a high abstraction level. Verifying a new protocol then collapses to a single refinement of DTXM; ongoing case studies re-verify Eiger-PORT+ (CC) and ROLA (UA) to validate both ends of the lattice.
 

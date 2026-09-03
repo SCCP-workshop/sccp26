@@ -58,16 +58,16 @@ Bio: Alexey Gotsman is a Research Professor at the IMDEA Software Institute in M
 <div class="event-head"><span class="event-time">9:40&ndash;10:15</span><span class="event-title">Session 1: Checking Reality</span></div>
 <div class="event-body" markdown="1">
 
-_Session Chair: Si Liu (Texas A&amp;M University)_
+_Session Chair: Si Liu (The Chinese University of Hong Kong, Shenzhen)_
 
 [**Extending Elle for Transaction Workloads with Duplicate Values**](https://arxiv.org/pdf/2607.17515) &#127908;  
-_Zhiheng Cai (Tsinghua University), Si Liu (Texas A&amp;M University), Hengfeng Wei (Hunan University), Yuxing Chen (Renmin University of China)_
+_Zhiheng Cai (Tsinghua University), Si Liu (The Chinese University of Hong Kong, Shenzhen), Hengfeng Wei (Hunan University), Yuxing Chen (Renmin University of China)_
 
 **[Efficient Black-Box Serializability Checking in the Presence of Range Predicates](papers/sccp26-serializability-range-predicates.pdf)** &#127908;  
-_Qikang Liu (Simon Fraser University), Si Liu (Texas A&amp;M University), Yuepeng Wang (Simon Fraser University)_
+_Qikang Liu (Simon Fraser University), Si Liu (The Chinese University of Hong Kong, Shenzhen), Yuepeng Wang (Simon Fraser University)_
 
 **[Specifying and Analyzing Transactional Consistency Models with Predicates](papers/sccp26-consistency-models-predicates.pdf)** (Extended Abstract) &#9889;  
-_Hengfeng Wei (Hunan University), Si Liu (Texas A&amp;M University), Yuxing Chen (Renmin University of China)_
+_Hengfeng Wei (Hunan University), Si Liu (The Chinese University of Hong Kong, Shenzhen), Yuxing Chen (Renmin University of China)_
 
 </div>
 </div>
@@ -116,10 +116,10 @@ _Session Chair: Hengfeng Wei (Hunan University)_
 _Jian Zhang (Northeastern University), Cheng Tan (Northeastern University)_
 
 [**Semantic Conformance of Concurrency Control Protocols under Mixed Isolation Levels**](http://arxiv.org/abs/2607.16696) &#127908;  
-_Qiuhuan Xiong (Nanjing University), Si Liu (Texas A&amp;M University), Hengfeng Wei (Hunan University), Yuxing Chen (Renmin University of China), Jidong Ge (Nanjing University)_
+_Qiuhuan Xiong (Nanjing University), Si Liu (The Chinese University of Hong Kong, Shenzhen), Hengfeng Wei (Hunan University), Yuxing Chen (Renmin University of China), Jidong Ge (Nanjing University)_
 
 **[Reduce Once, Verify Many: Verifying Isolation Guarantees via Hierarchical Abstractions](papers/SCCP_2026_Ghasemirad_final.pdf)** &#127908;  
-_Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (Texas A&amp;M University), David Basin (ETH Zurich)_
+_Shabnam Ghasemirad (ETH Zurich), Christoph Sprenger (ETH Zurich), Si Liu (The Chinese University of Hong Kong, Shenzhen), David Basin (ETH Zurich)_
 
 </div>
 </div>

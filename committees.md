@@ -12,7 +12,7 @@ title: Committees
 * Cheng Tan, Northeastern University (US)
 * Shuai Mu, Stony Brook University
 * Hengfeng Wei, Hunan University
-* Si Liu, Texas A&M University
+* Si Liu, The Chinese University of Hong Kong, Shenzhen
 * Alexey Gotsman, IMDEA Software Institute
 * Andreas Pavlogiannis, Aarhus University
 * Stan Rosenberg, CockroachDB
@@ -29,5 +29,5 @@ title: Committees
 * Cheng Tan, Northeastern University
 * Shuai Mu, Stony Brook University
 * Hengfeng Wei, Hunan University
-* Si Liu, Texas A&M University
+* Si Liu, The Chinese University of Hong Kong, Shenzhen
 
